@@ -1,4 +1,5 @@
 # AI, Machine Learning & Deep Learning Projects
+
 A curated portfolio of 12 end-to-end Computer Vision, Natural Language Processing, Predictive & Sequence Modeling, and Exploratory Data Analysis projects built with Python, TensorFlow, Keras, and Scikit-learn.
 
 ## Projects Overview
@@ -6,7 +7,7 @@ A curated portfolio of 12 end-to-end Computer Vision, Natural Language Processin
 ### Computer Vision
 | Project | Model / Approach | Dataset & Key Results | Notebook |
 | :--- | :--- | :--- | :--- |
-| **Indian Landmark Recognition** | MobileNetV2 Transfer Learning + Data Augmentation | **89.71%** val accuracy (90.14% peak) across 22 Indian monuments (3,372 train / 933 test images) | [View Notebook](./computer-vision/landmark_detection_mobilenetv2.ipynb) |
+| **Indian Landmark Recognition** | MobileNetV2 Transfer Learning + Data Augmentation | **89.71%** val accuracy (90.14% peak) across 22 Indian monuments (3,372 train / 933 test images) | [View Notebook](./computer-vision/landmark_detection_mobilenetv2.ipynb.ipynb) |
 | **Pet Breed Classification** | MobileNetV2 Transfer Learning + Data Augmentation | **85.42%** val accuracy (86.10% peak) across 37 breeds (Oxford-IIIT Pet) | [View Notebook](./computer-vision/pet_breed_classification_mobilenetv2.ipynb) |
 | **Object Detection** | Pre-trained SSD MobileNet V2 (TF Hub), OpenCV | Multi-object bounding-box detection (0.5 confidence threshold) | [View Notebook](./computer-vision/object_detection_ssd_mobilenet.ipynb) |
 
@@ -32,12 +33,14 @@ A curated portfolio of 12 end-to-end Computer Vision, Natural Language Processin
 | **Home Credit Default Risk EDA** | Pandas, Matplotlib, Seaborn, Anomaly & Missing-Value Handling | **307,511 loan records**, 74 cleaned features, multi-factor default visualizations & correlation heatmap | [View Notebook](./exploratory-data-analysis/home_credit_default_risk_eda.ipynb) |
 
 ## Tech Stack
-* **Deep Learning & CV:** TensorFlow, Keras, TensorFlow Hub, TensorFlow Datasets (TFDS), OpenCV, Pillow
-* **Machine Learning & NLP:** Scikit-learn, NLTK, TF-IDF, GridSearchCV
-* **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn
+- **Deep Learning & CV:** TensorFlow, Keras, TensorFlow Hub, TensorFlow Datasets (TFDS), OpenCV, Pillow
+- **Machine Learning & NLP:** Scikit-learn, NLTK, TF-IDF, GridSearchCV
+- **Data Analysis & Visualization:** Pandas, NumPy, Matplotlib, Seaborn
 
 ## How to Run
 1. Open any `.ipynb` file in **Kaggle**, **Google Colab**, or **Jupyter Notebook** with Internet enabled.
 2. If running locally, install the required packages:
    ```bash
    pip install tensorflow tensorflow-hub tensorflow-datasets opencv-python pillow scikit-learn nltk pandas numpy matplotlib seaborn kagglehub
+   ```
+3. Run all cells sequentially. Most notebooks automatically fetch their datasets; for Kaggle-attached CSV notebooks (Diabetes, Hate Speech, SMS Spam Naive Bayes, Home Credit), attach the corresponding Kaggle dataset or place the CSV in the notebook directory.
